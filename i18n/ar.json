@@ -1,0 +1,12 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "\"` runs the site's own CLI in its container (pm list, db:sync),": "\"` يشغّل أداة سطر الأوامر الخاصة بالموقع في حاويته (pm list وdb:sync)،",
+  "` says what the site is; `--nocobase-cli \"": "` يبيّن ماهية الموقع؛ و`--nocobase-cli \"",
+  "` sets up webship-js with the NocoBase step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات NocoBase؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-nocobase-project.sh": "`bash cmd-nocobase-project.sh",
+  "`bash cmd-tools-nocobase-cli.sh": "`bash cmd-tools-nocobase-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "with PostgreSQL 16, as services of a generic DDEV project (the site capped at 1.5 GB, it uses about 600 MB; its database at 512 MB), at https://": "مع PostgreSQL 16، خدماتٍ في مشروع DDEV عام (الموقع بحدّ ذاكرة 1.5 GB ويستهلك نحو 600 MB؛ وقاعدة بياناته بحدّ 512 MB)، على https://",
+  "NocoBase": "NocoBase",
+  "A builder for NocoBase sites (the Community Edition) with the default accounts and a test page, and the site's own CLI tool": "منشئ لمواقع NocoBase (إصدار المجتمع) مع الحسابات الافتراضية وصفحة اختبار، وأداة سطر الأوامر الخاصة بالموقع"
+}
